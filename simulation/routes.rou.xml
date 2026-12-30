@@ -1,0 +1,27 @@
+<routes>
+    <!-- Vehicle Types -->
+    <vType id="ambulance" vClass="emergency" color="1,0,0" accel="3.0" decel="4.5" length="5.0" maxSpeed="25"/>
+    <vType id="bus" vClass="bus" color="0,0,1" accel="2.5" decel="4.0" length="8.0" maxSpeed="20"/>
+    <vType id="truck" vClass="truck" color="0,1,0" accel="2.0" decel="3.5" length="6.0" maxSpeed="15"/>
+    <vType id="car" vClass="passenger" color="1,1,0" accel="2.5" decel="4.5" length="4.5" maxSpeed="20"/>
+    <vType id="bike" vClass="motorcycle" color="1,0,1" accel="3.0" decel="5.0" length="2.5" maxSpeed="15"/>
+
+
+    <!-- Routes per lane -->
+    <route id="N_left" edges="N_C C_W"/>
+    <route id="N_straight" edges="N_C C_S"/>
+    <route id="N_right" edges="N_C C_E"/>
+
+    <route id="S_left" edges="S_C C_E"/>
+    <route id="S_straight" edges="S_C C_N"/>
+    <route id="S_right" edges="S_C C_W"/>
+
+    <route id="E_left" edges="E_C C_N"/>
+    <route id="E_straight" edges="E_C C_W"/>
+    <route id="E_right" edges="E_C C_S"/>
+
+    <route id="W_left" edges="W_C C_S"/>
+    <route id="W_straight" edges="W_C C_E"/>
+    <route id="W_right" edges="W_C C_N"/>
+
+</routes>

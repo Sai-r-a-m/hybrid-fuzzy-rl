@@ -1,0 +1,4 @@
+controller,mean_lane_wait_sum_seconds,ambulance,truck,bus,class_metric
+Existing,568.11,20.49,52.14,46.95,mean_active_vehicle_wait_by_class
+DQN,171.87,14.54,76.31,32.5,total_active_vehicle_wait_by_class
+DQN + Fuzzy,131.25,2.47,18.44,11.9,mean_active_vehicle_wait_by_class
